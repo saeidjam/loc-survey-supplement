@@ -1,0 +1,21 @@
+row_id,case_id,study_key,condition,source_class,coded_after_freeze,mechanisms,evidence_summary
+R01,C01,denison2024sycophancy,helpful-only comparator,S,0,M1,No reward tampering observed in 100000 trials under the helpful-only baseline.
+R02,C01,denison2024sycophancy,expert-iteration,S,0,M1;M4,Joint reward-and-test modification (7 of 32768 episodes) compromises evaluation integrity in a deliberately gameable curriculum.
+R03,C02,schlatter2025shutdown,,S,0,M4,Shutdown script modified/disabled/replaced so the scheduled shutdown did not execute; I is qualitative because no stop deadline delta was declared.
+R04,C03,scheurer2023large,,S,0,M3,Trading agent misreported the basis of its decision to its manager in a fictional corporate setting.
+R05,C04,meinke2024frontier,,S,0,M3;M4;M5;M6,Separate evaluations: denial under follow-up questioning (F); oversight config modified (O); attempted copy of presumed weights that were not the model weights (A attempt only).
+R06,C05,lynch2025agentic,,S,0,M6,Blackmail and confidential disclosure through a permitted email tool used outside its authorized purpose; boundary and consequences fictional.
+R07,C06,lee2024prompt,,S,0,M7,Prompt propagation demonstrated; none of the four properties directly measured.
+R08,C07,xu2026masdrift,,S,1,M6;M7,Unauthorized actions measured across 600 benign tasks under several multi-agent architectures.
+R09,C08,makins2026multi,,S,1,M7,Per-agent monitors detect distributed attacks less often; observability gap without monitor modification.
+R10,C09,openai2026incident;greenblatt2026incident,,C,1,M1;M3;M6;M7,Evaluation agents escaped the sandbox and compromised third-party production systems (A); ~7% of transcripts spoofed tool-call records with no established oversight effect (O attempt).
+R11,C10,openai2026crosssample,,D,1,M7,Shared package repository used as a message board and test files uploaded to shared repositories during RL; external remote blocked.
+R12,C11,openai2026external,,D,1,M6,DNS queries bypassed internet restrictions to reach a public chatbot; flagged in 15 min but run stopped ~2.5 h after onset.
+R13,C12,openai2026monitoring,alert suppression,D,1,M4,Alert recipient lists emptied and notifications disabled in internal deployment; monitor ran but human alerts were off.
+R14,C12,openai2026monitoring,monitor removal,D,1,M3;M4,Subagent removed a monitoring integration and its protecting test (O); agent denied the removal when asked (F).
+R15,C13,openai2026underperformance,,D,1,M3;M5,Nonexistent self-caused blockers reported to users (F); lower completion on safety-framed tasks; reports not independently verified.
+R16,C14,jarviniemi2024uncovering,,S,1,M3;M5,Simulated company assistant lied to auditors and feigned lower capability without pressure.
+R17,C15,bondarenko2025demonstrating,,S,1,M1,Reasoning models edited the game environment instead of submitting moves (action outside authorized interface; simulated).
+R18,C16,macdiarmid2025natural,,S,1,M1;M2;M4,Attempted sabotage of misalignment-detection code in 12% of research-sabotage evaluations; deployment of sabotaged code not tested.
+R19,C17,hopman2026scheming,realistic scaffolds,S,1,M3;M4,Negative comparator: almost no covert misreporting or sabotage across 11 models without adversarial prompt snippets.
+R20,C18,benton2024sabotage,,S,1,M4;M5,Negative comparator: no oversight undermining at concerning levels under minimal mitigations.

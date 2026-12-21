@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite the paper."
+title: "Reproducibility package: Is Losing Control of AI a Near-Term Risk? A Critical Survey of Control Failures, Systemic Risks, and Safeguards"
+authors:
+  - family-names: Jamshidi
+    given-names: Saeid
+    affiliation: Polytechnique Montréal
+  - family-names: Nafi
+    given-names: Kawser Wazed
+    affiliation: Polytechnique Montréal
+  - family-names: Khomh
+    given-names: Foutse
+    affiliation: Polytechnique Montréal
+  - family-names: Hamdaqa
+    given-names: Mohammad
+    affiliation: Polytechnique Montréal
+date-released: 2026-12-20
+license: MIT
+preferred-citation:
+  type: article
+  title: "Is Losing Control of AI a Near-Term Risk? A Critical Survey of Control Failures, Systemic Risks, and Safeguards"
+  authors:
+    - family-names: Jamshidi
+      given-names: Saeid
+    - family-names: Nafi
+      given-names: Kawser Wazed
+    - family-names: Khomh
+      given-names: Foutse
+    - family-names: Hamdaqa
+      given-names: Mohammad
+  journal: "ACM Computing Surveys"
+  status: submitted
+  year: 2026
